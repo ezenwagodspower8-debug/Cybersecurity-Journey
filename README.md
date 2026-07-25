@@ -1,4 +1,4 @@
-This Defines the journey of a thousand miles that start with a step. I frozen have determined to finish this course and get a job on it. SO HELP ME GOD!!!
+This Defines the journey of a thousand miles that start with a step. I Godspower have determined to finish this course and get a job on it. SO HELP ME GOD!!!
 
 #Cybersecurity Journey
 Documenting my journey into Cybersecurity
